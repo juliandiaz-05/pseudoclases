@@ -1,0 +1,17 @@
+button:hover{
+background-color: aqua;
+cursor:help;
+}
+p::first-letter{
+  background-color: gray;
+}
+h2::before{
+  content: "*"
+}
+input:focus {
+  background-color: blueviolet;
+  display: inline;
+}
+label{
+  color: blue;
+}

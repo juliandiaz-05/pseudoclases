@@ -1,0 +1,69 @@
+#Boton1:hover{
+ background-color: rgb(201, 10, 10);
+}
+#Boton2:active{
+  background-color: blue;
+}
+
+#Boton3:focus{
+  background-color: #7bff00;
+}
+li:first-child{
+  background-color: aquamarine;
+}
+li:last-child{
+  color: blue;
+}
+li:nth-child(2){
+  font-weight: bold;
+}
+section::first-letter{
+  text-decoration: underline;
+  color:darkorange
+}
+section::first-line{
+  color:rgb(85, 255, 0)
+  
+}
+.parrafo::after{
+  content:"😈​";
+}
+
+.parrafo::before{
+  content:"😈​";
+}
+.card {
+  position: relative;
+  width: 320px;
+  background: #c2c2c2;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  margin: 40px auto;
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #ff00b3, #88ff00);
+  border-radius: 50%;
+  opacity: 0.3;
+  z-index: -1;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  color: rgb(0, 8, 255);
+}
+button:hover{
+  background-color: darkgoldenrod;
+  cursor: grabbing;
+}
